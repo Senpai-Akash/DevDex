@@ -95,6 +95,31 @@ export function ProfileCardDisplay({
         Open Export Studio
       </button>
 
+        <AnimatePresence>
+          {showExportModal && (
+            <motion.div
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              className="fixed inset-0 z-[100] flex items-center justify-center overflow-hidden bg-black/70 p-4 backdrop-blur-md"
+              onClick={() => setShowExportModal(false)}
+            >
+              <motion.div
+                initial={{ opacity: 0, scale: 0.95, y: 20 }}
+                animate={{ opacity: 1, scale: 1, y: 0 }}
+                exit={{ opacity: 0, scale: 0.95, y: 20 }}
+                className="relative h-full max-h-[92vh] w-full max-w-7xl overflow-hidden rounded-3xl border border-white/10 bg-slate-900/90 shadow-2xl shadow-black/50 flex flex-col"
+                onClick={(e) => e.stopPropagation()}
+              >
+                <ExportStudio
+                  cardData={cardData}
+                  theme={activeTheme}
+                  onClose={() => setShowExportModal(false)}
+                />
+              </motion.div>
+            </motion.div>
+          )}
+        </AnimatePresence>
        <AnimatePresence>
          {showExportModal && (
            <motion.div

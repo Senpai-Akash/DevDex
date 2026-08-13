@@ -28,6 +28,26 @@ Whether you're a student, open-source contributor, recruiter, or developer, DevD
 
 ---
 
+---
+
+# 🚀 Live Demo
+
+Try DevDex directly in your browser:
+
+<div align="center">
+
+### 🎴 Generate Your Developer Card
+
+<a href="https://devdex-nu.vercel.app">
+
+**👉 Open DevDex**
+
+</a>
+
+</div>
+
+Enter any public GitHub username and turn their profile into a collectible developer card.
+
 # 📸 Showcase
 
 <div align="center">
